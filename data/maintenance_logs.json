@@ -1,0 +1,110 @@
+[
+  {
+    "unit_id": 42,
+    "component_name": "High-Pressure Turbine Module",
+    "last_inspection_date": "2025-11-12",
+    "replaced_parts": [
+      {
+        "part_name": "HPT Blade Set",
+        "part_serial_number": null,
+        "install_date": "2025-11-12",
+        "technician_id": "TECH-0087"
+      },
+      {
+        "part_name": "Combustion Liner",
+        "part_serial_number": "CL-20251108-4417",
+        "install_date": "2025-11-08",
+        "technician_id": "TECH-0023"
+      }
+    ],
+    "signed_off_by": null,
+    "notes": "Blade set replaced during scheduled overhaul. Serial number pending QA upload."
+  },
+  {
+    "unit_id": 18,
+    "component_name": "Fan Module Assembly",
+    "last_inspection_date": "2026-06-20",
+    "replaced_parts": [
+      {
+        "part_name": "Fan Blade #3",
+        "part_serial_number": "FB-20260618-1102",
+        "install_date": "2026-06-18",
+        "technician_id": "TECH-0041"
+      }
+    ],
+    "signed_off_by": "INSP-Ramirez-A",
+    "notes": "Routine blade swap after FOD event. All checks passed."
+  },
+  {
+    "unit_id": 55,
+    "component_name": "Low-Pressure Compressor",
+    "last_inspection_date": "2026-05-30",
+    "replaced_parts": [
+      {
+        "part_name": "LPC Stator Vane Ring",
+        "part_serial_number": "SV-20260527-8890",
+        "install_date": "2026-05-27",
+        "technician_id": "TECH-0065"
+      },
+      {
+        "part_name": "Bleed Valve Actuator",
+        "part_serial_number": "BVA-20260501-3321",
+        "install_date": "2026-05-01",
+        "technician_id": "TECH-0065"
+      }
+    ],
+    "signed_off_by": "INSP-Chen-W",
+    "notes": "Compressor wash performed prior to stator replacement."
+  },
+  {
+    "unit_id": 73,
+    "component_name": "Accessory Gearbox",
+    "last_inspection_date": "2026-04-10",
+    "replaced_parts": [
+      {
+        "part_name": "Fuel Pump Drive Shaft",
+        "part_serial_number": "FP-20260409-5578",
+        "install_date": "2026-04-09",
+        "technician_id": "TECH-0012"
+      }
+    ],
+    "signed_off_by": "INSP-Nakamura-T",
+    "notes": "Gearbox oil analysis within limits. Shaft replaced preventively."
+  },
+  {
+    "unit_id": 91,
+    "component_name": "Exhaust Gas Temperature Probe Assembly",
+    "last_inspection_date": "2026-06-01",
+    "replaced_parts": [
+      {
+        "part_name": "EGT Thermocouple #2",
+        "part_serial_number": "TC-20260531-9944",
+        "install_date": "2026-05-31",
+        "technician_id": "TECH-0098"
+      },
+      {
+        "part_name": "Probe Harness",
+        "part_serial_number": "PH-20260531-9945",
+        "install_date": "2026-05-31",
+        "technician_id": "TECH-0098"
+      }
+    ],
+    "signed_off_by": "INSP-Okafor-E",
+    "notes": "EGT spread anomaly resolved after thermocouple replacement."
+  },
+  {
+    "unit_id": 7,
+    "component_name": "Starter-Generator Unit",
+    "last_inspection_date": "2026-03-15",
+    "replaced_parts": [
+      {
+        "part_name": "Starter Clutch Assembly",
+        "part_serial_number": "SCA-20260314-6612",
+        "install_date": "2026-03-14",
+        "technician_id": "TECH-0055"
+      }
+    ],
+    "signed_off_by": "INSP-Johansson-L",
+    "notes": "Hot start events traced to clutch slippage. Issue resolved."
+  }
+]

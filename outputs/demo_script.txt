@@ -1,0 +1,21 @@
+# AeroSight MRO Copilot — Demo Narration Script (90 Seconds)
+
+**[Step 1: Dashboard loaded, demo unit selected]**
+*Visual: Top of the dashboard, showing Unit 42, Predicted RUL 18 cycles, Engine Health Critical.*
+"Welcome to the AeroSight Edge AI Secure MRO Copilot. Here we have our main dashboard monitoring a fleet of turbofan engines. Let's look at Engine Unit 42. Our predictive maintenance model, analyzing live sensor telemetry, has flagged this unit's health as Critical, estimating only 18 operational cycles remaining before potential failure."
+
+**[Step 2: Maintenance log panel showing the replaced component]**
+*Visual: Scroll down to the Maintenance Record panel showing the JSON.*
+"Before we just pull the engine offline, our Copilot automatically cross-references its historical maintenance logs. Here we can see the raw log from its last shop visit, where the High-Pressure Turbine Module had a blade set replaced during a scheduled overhaul."
+
+**[Step 3: Issue panel showing missing part-lineage flag, trust score ~42%]**
+*Visual: Scroll to the Detected Issues and Record Trust Score.*
+"However, our rule-based trust engine caught something alarming. It assigned this record a Trust Score of just 40%. Why? As you can see in the Detected Issues panel, there is a missing part lineage flag — the installed blade set has no serial number recorded, and the work was never officially signed off by a supervisor."
+
+**[Step 4: Manual section panel showing the retrieved traceability SOP text]**
+*Visual: Pan to the Relevant Manual Section panel.*
+"To help the operator resolve this, the Copilot immediately uses Retrieval-Augmented Generation to pull the exact Standard Operating Procedure from the maintenance manual. It highlights Section 2 on Part Traceability, confirming that any part without a verifiable serial number means the engine is technically uncertified for flight."
+
+**[Step 5: Recommendation panel, audit trail expanded]**
+*Visual: Focus on the Recommendation banner and expand the Full Audit Trail JSON.*
+"Combining the critically low Remaining Useful Life prediction with a highly untrusted maintenance record, the decision engine overrides standard scheduling. It outputs a definitive recommendation: 'Hold release, request supervisor verification.' And for full regulatory transparency, every piece of data used to make this decision is securely logged in the complete audit trail below. This is how Edge AI and verifiable data trust combine to ensure zero compromises on aviation safety."
